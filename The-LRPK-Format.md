@@ -46,7 +46,7 @@ VERSINFO, aka Version info, should be the very first lump to be found and read. 
 * **0x04:** Source port revision. If engine matches, this acts as a second number to notify the user if the save is too new for the current build.
 
 ***
-Here on, lumps may be read/written in any order. LINEDEF and RIDERDEF are 'critical' lumps. These lumps explicitly store data that is necessary for a track to work under "6.2" conditions and require the most exact data. Special lumps, such as TRACKDEF, LINEDECO, LINESPEC (TBA), RIDERMOD (TBA), and RIDERMOD (TBA), contain a mix of critical and non-critical data to the track. Post 6.2 features, aka red line multipliers or scenery thickness, will be stored in special lumps.
+Here on, lumps may be read/written in any order. LINEDEF and RIDERDEF are 'critical' lumps. These lumps explicitly store data that is necessary for a track to work under "6.2" conditions and require the most exact data. Special lumps, such as TRACKDEF, LINEDECO, LINESPEC (TBA), and RIDERMOD (TBA), contain a mix of critical and non-critical data to the track. Post 6.2 features, aka red line multipliers or scenery thickness, will be stored in special lumps.
 
 ***
 ## LINEDEF
