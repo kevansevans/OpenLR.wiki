@@ -29,9 +29,9 @@ For N specified times as read in the the header (0x04 to 0x07):
 * LINEDECO
 * RIDERDEF
 ***
-## Version info
+## VERSINFO
 
-Version info should be the very first lump to be found and read. The data in here helps notify the engine if it contains data that is unsupported, or came from a special build that added nonstandard data. It is recommended that source port devs only send an alert to the user that there are potentially unsupported features within the save, and that they may experience a less than ideal track playback experience.
+VERSINFO, aka Version info, should be the very first lump to be found and read. The data in here helps notify the engine if it contains data that is unsupported, or came from a special build that added nonstandard data. It is recommended that source port devs only send an alert to the user that there are potentially unsupported features within the save, and that they may experience a less than ideal track playback experience.
 
 * **0x00:** In-dev save, for when tracks are made with experimental features not yet finalized. Read as a Bool. Recommended to ignore every other flag in this lump if true, and highly encouraged to notify the user.
 * **0x01:** Engine version, to denote what source port the save was made in. Reserved values:
