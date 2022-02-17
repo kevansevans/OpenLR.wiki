@@ -5,7 +5,7 @@ This style of data is borrowed from how id Software's Doom stored it's data in w
 To help compress the format, the LRPK takes a few liberties to ensure it takes as little space as possible, such as isolating non-critical info to separate data chunks, and culling unnecessary info for specific data types.
 
 ***
-### Header
+## Header
 
 * **0x00:** Magic number 4C 52 50 4B, read as a string spelling out LRPK
 * **0x04:** Unsigned 32 bit unsigned integer Number of directories
@@ -14,7 +14,7 @@ To help compress the format, the LRPK takes a few liberties to ensure it takes a
 Header size is currently 12 bytes.
 
 ***
-#### Directory list
+## Directory list
 
 From the offset grabbed from 0x08, you'll find the directory list. These data entries are nothing more than pairs of info to instruct the load where and how to read the data.
 
@@ -22,7 +22,7 @@ For N specified times as read in the the header (0x04 to 0x07):
 * **0x00:** 8 character string denoting the data type, hereby as 'Lumps' from now on.
 * **0x08:** Offset pointer to the data within the file. Header size (12) will need to be added.
 ***
-#### Currently supported lumps:
+## Currently supported lumps:
 * VERSINFO
 * TRACKDEF
 * LINEDEF
