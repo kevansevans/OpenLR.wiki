@@ -8,7 +8,7 @@ To help compress the format, the LRPK takes a few liberties to ensure it takes a
 # Header
 
 * **0x00:** Magic number 4C 52 50 4B, read as a string spelling out LRPK
-* **0x04:** Unsigned 32 bit unsigned integer Number of directories
+* **0x04:** Unsigned 32 bit unsigned integer denoting number of directories
 * **0x08:** 32 bit unsigned integer to directory pointers with header size added.
 
 Header size is currently 12 bytes.
