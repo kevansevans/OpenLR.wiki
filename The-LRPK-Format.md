@@ -1,5 +1,3 @@
-## The LRPK format
-***
 The LRPK format is a specially designed binary save type for Line Rider that focuses on being version agnostic, feature agnostic, and has the added bonus of being the smallest save format yet. While it is not as flexible as using JSON, it's designed in such a way that adding extra data to the save is easy as can be.
 
 This style of data is borrowed from how id Software's Doom stored it's data in .wads. By using a directory table of pointers, the format can quickly and easily add new data to the save without having to majorly rework how info is being read.
