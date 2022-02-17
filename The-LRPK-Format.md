@@ -5,7 +5,7 @@ This style of data is borrowed from how id Software's Doom stored it's data in w
 To help compress the format, the LRPK takes a few liberties to ensure it takes as little space as possible, such as isolating non-critical info to separate data chunks, and culling unnecessary info for specific data types.
 
 ***
-## Header
+# Header
 
 * **0x00:** Magic number 4C 52 50 4B, read as a string spelling out LRPK
 * **0x04:** Unsigned 32 bit unsigned integer Number of directories
@@ -22,14 +22,14 @@ For N specified times as read in the the header (0x04 to 0x07):
 * **0x00:** 8 character string denoting the data type, hereby as 'Lumps' from now on.
 * **0x08:** Offset pointer to the data within the file. Header size (12) will need to be added.
 ***
-## Currently supported lumps:
+# Currently supported lumps:
 * VERSINFO
 * TRACKDEF
 * LINEDEF
 * LINEDECO
 * RIDERDEF
 ***
-### Version info
+## Version info
 
 Version info should be the very first lump to be found and read. The data in here helps notify the engine if it contains data that is unsupported, or came from a special build that added nonstandard data. It is recommended that source port devs only send an alert to the user that there are potentially unsupported features within the save, and that they may experience a less than ideal track playback experience.
 
