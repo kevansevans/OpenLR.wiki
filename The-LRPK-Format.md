@@ -92,7 +92,7 @@ Trackdef contains info on the track's properties. Take careful notice of the sta
 * **0x01:** String in T length denoting track name
 * **From the end of T:** 1 Byte denoting length of author name (N)
 * **End of T + 1:** String in N length denoting author name
-* **Enf of N:** 1 Byte denoting grid model.
+* **End of N:** 1 Byte denoting grid model.
    * 0: 6.0 Grid Physics
    * 1: 6.1 Grid Physics
    * 2: 6.2 Grid Physics (Default)
