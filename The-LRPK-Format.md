@@ -75,7 +75,7 @@ For N times:
 * **0x0C:** X position of the end, Single precision float
 * **0x10:** Y position of the end, Single precision float
 
-Scenery lines do not need to maintain double precision, as by the time the impressions are noticeable, the user is already far off into the millions on the canvas. Since line positions are interpreted as pixel positions (at a scale of 1 of course), 0.01 is a hundredth of a pixel, meaning you'd have to be extremely zoomed in to see a hint of that being wonky, let alone anything smaller.
+Scenery lines do not need to maintain double precision, as by the time the imprecisions are noticeable, the user is already far off into the billions on the canvas. Since line positions are interpreted as pixel positions (at a scale of 1 of course), 0.01 is a hundredth of a pixel, meaning you'd have to be extremely zoomed in to see a hint of that being wonky, let alone anything smaller.
 
 ## RIDERDEF
 
