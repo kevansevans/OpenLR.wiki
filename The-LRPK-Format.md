@@ -19,7 +19,7 @@ Header size is currently 12 bytes.
 From the offset grabbed from 0x08, you'll find the directory list. These data entries are nothing more than pairs of info to instruct the load where and how to read the data.
 
 For N specified times as read in the the header (0x04 to 0x07):
-* **0x00:** 8 character string denoting the data type, hereby as 'Lumps' from now on.
+* **0x00:** 8 character UTF-8 string denoting the data type, hereby as 'Lumps' from now on.
 * **0x08:** Offset pointer to the data within the file. Header size (12) will need to be added.
 ***
 # Currently supported lumps:
@@ -28,6 +28,9 @@ For N specified times as read in the the header (0x04 to 0x07):
 * LINEDEF
 * LINEDECO
 * RIDERDEF
+
+Lumps that are fewer than 8 characters must be padded with spaces, no null terminator.
+
 ***
 ## VERSINFO
 
@@ -89,9 +92,9 @@ RIDERDEF contains info on Rider position only. For each RIDERDEF lump found, add
 Trackdef contains info on the track's properties. Take careful notice of the starts of these offsets, as they are not static.
 
 * **0x00:** 1 Byte length denoting string length track name (T)
-* **0x01:** String in T length denoting track name
+* **0x01:** UTF-8 String in T length denoting track name
 * **From the end of T:** 1 Byte denoting length of author name (N)
-* **End of T + 1:** String in N length denoting author name
+* **End of T + 1:** UTF-8 String in N length denoting author name
 * **End of N:** 1 Byte denoting grid model.
    * 0: 6.0 Grid Physics
    * 1: 6.1 Grid Physics
@@ -101,7 +104,7 @@ Trackdef contains info on the track's properties. Take careful notice of the sta
 
 # In-Dev lumps and plans
 
-* LINESPEC. Due to the nature of various engines supporting a wide variety of features and niche things, this lump will be reserved for lines that have non-standard (6.2) data in it. The format is planned as such:
+* LINESPEC. Due to the nature of various engines supporting a wide variety of features and niche things, this lump will be reserved for lines that have non-standard data in it (Post 6.2). The format is planned as such:
    * **0x00:** 32 bit unsigned integer, denoting which line is to be set with special data
    * **0x04:** 32 bit unsigned integer denoting JSON string length (S)
    * **0x05:** JSON string at S length containing custom data.
