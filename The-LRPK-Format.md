@@ -16,7 +16,7 @@ Header size is currently 12 bytes.
 ***
 # Directory list
 
-From the offset grabbed from 0x08, you'll find the directory list. These data entries are nothing more than pairs of info to instruct the load where and how to read the data.
+From the offset grabbed from 0x08, you'll find the directory list. These data entries are nothing more than pairs of info to instruct the loader where and how to read the data.
 
 For N specified times as read in the the header (0x04 to 0x07):
 * **0x00:** 8 character UTF-8 string denoting the data type, hereby as 'Lumps' from now on.
