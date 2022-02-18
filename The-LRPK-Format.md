@@ -20,6 +20,7 @@ From the offset grabbed from 0x08, you'll find the directory list. These data en
 
 For N specified times as read in the the header (0x04 to 0x07):
 * **0x00:** 8 character UTF-8 string denoting the data type, hereby as 'Lumps' from now on.
+   * Lumps that are fewer than 8 characters must be padded with spaces, no null terminator.
 * **0x08:** Offset pointer to the data within the file. Header size (12) will need to be added.
 ***
 # Currently supported lumps:
@@ -28,8 +29,6 @@ For N specified times as read in the the header (0x04 to 0x07):
 * LINEDEF
 * LINEDECO
 * RIDERDEF
-
-Lumps that are fewer than 8 characters must be padded with spaces, no null terminator.
 
 ***
 ## VERSINFO
